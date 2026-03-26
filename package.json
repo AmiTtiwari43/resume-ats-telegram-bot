@@ -1,0 +1,23 @@
+{
+  "name": "drcode-resume-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "mammoth": "^1.12.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "pdf-parse": "^1.1.1",
+    "pdf-parse-new": "^2.0.0",
+    "pdfmake": "^0.2.10",
+    "tesseract.js": "^7.0.0"
+  }
+}
